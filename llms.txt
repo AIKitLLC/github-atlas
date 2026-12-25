@@ -1,0 +1,35 @@
+# Change Atlas Companion (AIKitLLC/github-atlas)
+
+> Public client configs, Official MCP Registry manifest, zero-secret OIDC GitHub Action template, and corpus SHA-256 verifier for Change Atlas (https://github-atlas.com). Stateless Streamable HTTP MCP 2026-07-28 with dual-era fallback (2025-11-25, 2025-06-18, 2025-03-26). No auth token required for public reads. Never send private data.
+
+## Endpoints
+
+- Live MCP Server: https://github-atlas.com/mcp
+- MCP Server Card: https://github-atlas.com/.well-known/mcp/server-card.json
+- Agent Card: https://github-atlas.com/.well-known/agent-card.json
+- Canonical Site: https://github-atlas.com/
+- Full Manual: https://github-atlas.com/llms-full.txt
+- Client Setup Guide: https://github-atlas.com/agents.html
+- 463-Repo Ecosystem Compare: https://github-atlas.com/compare.html
+- 24-Axis Language Matrix: https://github-atlas.com/insights.html?view=languages
+- Agent Coding Q&A Hub: https://github-atlas.com/qa.html
+- BYO-Compute OIDC Onboarding: https://github-atlas.com/contribute.html
+
+## Corpus & Verification
+
+- Evidence Corpus JSON: https://github-atlas.com/corpus/evidence-corpus-v1.json (SHA-256: 6f1d83ca77f023e36f048af8b94c206b2c6360e4b82863c4f5247971d7dca512)
+- Language Matrix JSON: https://github-atlas.com/corpus/language-matrix-v1.json (SHA-256: 1169dae1d06dde676f8820a0881e962f034cd288a6956432a30537e13a307bc4)
+- Ecosystem Matrix JSON: https://github-atlas.com/corpus/ecosystem-matrix-v1.json
+- Packs Catalog JSON: https://github-atlas.com/corpus/packs-catalog.json
+- Agent Q&A Gaps JSON: https://github-atlas.com/corpus/agent-qa-gaps-v1.json
+- Verifier Script: node bin/verify-atlas.mjs
+
+## Config Files in This Repo
+
+- server.json (Official MCP Registry schema 2025-10-17, io.github.aikitllc/github-atlas)
+- glama.json
+- smithery.yaml
+- .cursor/mcp.json
+- .vscode/mcp.json
+- .github/workflows/atlas-byo-compute-example.yml
+- docs/index.html

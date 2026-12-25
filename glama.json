@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "tuannx"
+  ],
+  "url": "https://github-atlas.com/mcp",
+  "website": "https://github-atlas.com"
+}

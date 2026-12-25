@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "github-atlas": {
+      "type": "http",
+      "url": "https://github-atlas.com/mcp"
+    }
+  }
+}

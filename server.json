@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.aikitllc/github-atlas",
+  "description": "Stateless MCP 2026-07-28 server for architecture X-rays, symbol graphs, Big-O blast radius, 463-repo OSS comparison, and provenance-gated performance insights across public GitHub repositories.",
+  "repository": {
+    "url": "https://github.com/AIKitLLC/github-atlas",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://github-atlas.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://github-atlas.com/mcp"
+    }
+  ]
+}
