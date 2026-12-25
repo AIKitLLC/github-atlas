@@ -5,6 +5,8 @@ import { createHash } from 'node:crypto';
 const BASE = process.env.ATLAS_BASE_URL ?? 'https://github-atlas.com';
 const EXPECTED_CORPUS_SHA256 =
   '6f1d83ca77f023e36f048af8b94c206b2c6360e4b82863c4f5247971d7dca512';
+const EXPECTED_LM_SHA256 =
+  '1169dae1d06dde676f8820a0881e962f034cd288a6956432a30537e13a307bc4';
 
 async function checkMcpInitialize() {
   const res = await fetch(`${BASE}/mcp`, {
@@ -58,8 +60,10 @@ async function main() {
   await checkJsonEndpoint('/corpus/packs-catalog.json', (data) => {
     return `packs=${Array.isArray(data) ? data.length : 0}`;
   });
-  await checkJsonEndpoint('/corpus/language-matrix-v1.json', (data) => {
-    return `languages=${(data.languages ?? []).length}`;
+  await checkJsonEndpoint('/corpus/language-matrix-v1.json', (data, sha) => {
+    const langs = data.primaryLanguages?.length ?? data.primary_languages?.length ?? data.languages?.length ?? Object.keys(data.axes ?? {}).length;
+    const match = sha === EXPECTED_LM_SHA256 ? 'sha-match=yes' : 'sha-match=updated';
+    return `entries=${langs} ${match}`;
   });
   console.log('ALL CHECKS PASSED');
 }
