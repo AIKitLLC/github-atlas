@@ -1,0 +1,37 @@
+name: "Change Atlas Architecture & Corpus Verifier"
+description: "Zero-secret verification of Change Atlas stateless MCP 2026-07-28, registry manifest, Atom feed, SHA-256 corpus digests, and optional CycloneDX SBOM."
+author: "AIKitLLC"
+branding:
+  icon: "compass"
+  color: "blue"
+
+inputs:
+  repo:
+    description: "Optional GitHub owner/repo slug to link and probe badge status in the Job Summary."
+    required: false
+    default: ""
+  verify-mcp:
+    description: "Verify stateless MCP 2026-07-28 initialize handshake and /mcp/server.json."
+    required: false
+    default: "true"
+  verify-corpus:
+    description: "Verify public corpus JSON digests, marketing/UX/AX scorecard, and /feed.xml."
+    required: false
+    default: "true"
+  verify-sbom:
+    description: "Verify CycloneDX SBOM endpoints (/corpus/sbom-cyclonedx-v1.json and /.well-known/sbom)."
+    required: false
+    default: "false"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Verify Change Atlas MCP, corpus, and feed
+      shell: bash
+      env:
+        ATLAS_REPO: ${{ inputs.repo }}
+        ATLAS_VERIFY_MCP: ${{ inputs.verify-mcp }}
+        ATLAS_VERIFY_CORPUS: ${{ inputs.verify-corpus }}
+        ATLAS_VERIFY_SBOM: ${{ inputs.verify-sbom }}
+      run: |
+        node "${{ github.action_path }}/bin/verify-atlas.mjs" --summary-file "${GITHUB_STEP_SUMMARY:-}"

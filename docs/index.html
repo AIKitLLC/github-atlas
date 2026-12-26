@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Change Atlas — Stateless MCP 2026-07-28 &amp; OSS Architecture Portal</title>
-  <meta name="description" content="Public companion portal for Change Atlas (github-atlas.com): stateless MCP 2026-07-28 client configs, 463-repo OSS Ecosystem Compare, 24-axis Language Matrix, Agent Q&amp;A, and zero-secret OIDC onboarding.">
+  <title>Change Atlas — Stateless MCP 2026-07-28, GitHub Action &amp; OSS Architecture Portal</title>
+  <meta name="description" content="Public companion portal for Change Atlas (github-atlas.com): zero-secret AIKitLLC/github-atlas@v1 GitHub Action, stateless MCP 2026-07-28 client configs, 463-repo OSS Ecosystem Compare, 24-axis Language Matrix, and Agent Q&amp;A.">
   <link rel="canonical" href="https://github-atlas.com/">
+  <link rel="alternate" type="application/atom+xml" title="Change Atlas Feed" href="https://github-atlas.com/feed.xml">
   <style>
     :root { color-scheme: dark; --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --green: #3fb950; }
     * { box-sizing: border-box; }
@@ -32,18 +33,29 @@
   <main>
     <header>
       <h1>Change Atlas (<code>github-atlas.com</code>)</h1>
-      <p class="lead">Stateless Streamable HTTP MCP (<code>2026-07-28</code>), architecture X-rays &amp; symbol graphs (<code>codegraph.wasm</code> <code>CGF1</code>), 463-repo OSS Ecosystem Compare, 24-axis Language Matrix, and Agent Coding Q&amp;A.</p>
+      <p class="lead">Stateless Streamable HTTP MCP (<code>2026-07-28</code>), zero-secret composite GitHub Action (<code>AIKitLLC/github-atlas@v1</code>), 463-repo OSS Ecosystem Compare, 24-axis Language Matrix, and Agent Coding Q&amp;A.</p>
       <div class="badges">
         <a href="https://github-atlas.com/openai/codex?utm_source=github_pages"><img src="https://github-atlas.com/badge/openai/codex.svg" alt="openai/codex on Change Atlas"></a>
         <a href="https://github-atlas.com/AIKitLLC/rul-sqlite?utm_source=github_pages"><img src="https://github-atlas.com/badge/AIKitLLC/rul-sqlite.svg?style=freshness" alt="AIKitLLC/rul-sqlite freshness"></a>
+        <a href="https://github.com/AIKitLLC/github-atlas/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/release-v1.1.0-1f6feb" alt="Release v1.1.0"></a>
       </div>
       <div class="cta-row">
         <a class="btn primary" href="https://github-atlas.com/?utm_source=github_pages">Open github-atlas.com</a>
         <a class="btn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=github-atlas&amp;config=eyJ1cmwiOiJodHRwczovL2dpdGh1Yi1hdGxhcy5jb20vbWNwIn0%3D">Install in Cursor</a>
         <a class="btn" href="vscode:mcp/install?%7B%22name%22%3A%22github-atlas%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fgithub-atlas.com%2Fmcp%22%7D">Install in VS Code</a>
+        <a class="btn" href="https://github.com/AIKitLLC/github-atlas/releases/tag/v1.1.0">Release v1.1.0</a>
         <a class="btn" href="https://github.com/AIKitLLC/github-atlas">Companion Repo</a>
       </div>
     </header>
+
+    <section style="margin-bottom: 28px;">
+      <h2 style="font-size: 1.2rem; margin: 0 0 8px;">3-Line Zero-Secret GitHub Action (<code>@v1</code>)</h2>
+      <p style="color: var(--muted); font-size: 0.92rem; margin: 0 0 10px;">No API keys and no <code>contents: write</code>. Verifies MCP <code>2026-07-28</code>, <code>/mcp/server.json</code>, <code>/feed.xml</code>, corpus SHA-256 digests, marketing/UX/AX scorecard, and optional CycloneDX SBOM, posting a Markdown table to <code>$GITHUB_STEP_SUMMARY</code>.</p>
+      <pre>- uses: AIKitLLC/github-atlas@v1
+  with:
+    repo: ${{ github.repository }}</pre>
+      <p style="font-size: 0.88rem; margin: 8px 0 0;"><a href="https://github.com/AIKitLLC/github-atlas/releases/tag/v1.1.0" style="color:var(--accent)">Release notes (v1.1.0) →</a></p>
+    </section>
 
     <section class="grid">
       <article class="card">
@@ -81,11 +93,12 @@
     <section style="margin-top: 28px;">
       <h2>Quick Verify</h2>
       <pre>claude mcp add --transport http github-atlas https://github-atlas.com/mcp
-node bin/verify-atlas.mjs</pre>
+node bin/verify-atlas.mjs
+node bin/verify-atlas.mjs --sbom</pre>
     </section>
 
     <footer>
-      Canonical site: <a href="https://github-atlas.com/?utm_source=github_pages" style="color:var(--accent)">github-atlas.com</a> · Source companion: <a href="https://github.com/AIKitLLC/github-atlas" style="color:var(--accent)">AIKitLLC/github-atlas</a> (Apache-2.0). Never send private data to the public endpoint.
+      Canonical site: <a href="https://github-atlas.com/?utm_source=github_pages" style="color:var(--accent)">github-atlas.com</a> · Source companion: <a href="https://github.com/AIKitLLC/github-atlas" style="color:var(--accent)">AIKitLLC/github-atlas</a> (<a href="https://github.com/AIKitLLC/github-atlas/releases/tag/v1.1.0" style="color:var(--accent)">v1.1.0</a>, Apache-2.0). Never send private data to the public endpoint.
     </footer>
   </main>
 </body>

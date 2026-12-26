@@ -1,12 +1,14 @@
 # Change Atlas Companion (AIKitLLC/github-atlas)
 
-> Public client configs, Official MCP Registry manifest, zero-secret OIDC GitHub Action template, and corpus SHA-256 verifier for Change Atlas (https://github-atlas.com). Stateless Streamable HTTP MCP 2026-07-28 with dual-era fallback (2025-11-25, 2025-06-18, 2025-03-26). No auth token required for public reads. Never send private data.
+> Public client configs, Official MCP Registry manifest, zero-secret composite GitHub Action (`AIKitLLC/github-atlas@v1`), OIDC workflow template, and corpus SHA-256 verifier for Change Atlas (https://github-atlas.com). Stateless Streamable HTTP MCP 2026-07-28 with dual-era fallback (2025-11-25, 2025-06-18, 2025-03-26). No auth token required for public reads. Never send private data.
 
 ## Endpoints
 
 - Live MCP Server: https://github-atlas.com/mcp
+- MCP Registry Manifest: https://github-atlas.com/mcp/server.json
 - MCP Server Card: https://github-atlas.com/.well-known/mcp/server-card.json
 - Agent Card: https://github-atlas.com/.well-known/agent-card.json
+- Atom Feed: https://github-atlas.com/feed.xml
 - Canonical Site: https://github-atlas.com/
 - Full Manual: https://github-atlas.com/llms-full.txt
 - Client Setup Guide: https://github-atlas.com/agents.html
@@ -21,11 +23,14 @@
 - Language Matrix JSON: https://github-atlas.com/corpus/language-matrix-v1.json (SHA-256: 1169dae1d06dde676f8820a0881e962f034cd288a6956432a30537e13a307bc4)
 - Ecosystem Matrix JSON: https://github-atlas.com/corpus/ecosystem-matrix-v1.json
 - Packs Catalog JSON: https://github-atlas.com/corpus/packs-catalog.json
+- Marketing / UX / AX Scorecard JSON: https://github-atlas.com/corpus/marketing-ux-ax-scorecard-v1.json
 - Agent Q&A Gaps JSON: https://github-atlas.com/corpus/agent-qa-gaps-v1.json
-- Verifier Script: node bin/verify-atlas.mjs
+- Composite GitHub Action: `uses: AIKitLLC/github-atlas@v1` (release `v1.1.0`)
+- Verifier Script: `node bin/verify-atlas.mjs` (optional `--sbom`)
 
 ## Config Files in This Repo
 
+- action.yml (zero-secret composite GitHub Action, @v1)
 - server.json (Official MCP Registry schema 2025-10-17, io.github.aikitllc/github-atlas)
 - glama.json
 - smithery.yaml
