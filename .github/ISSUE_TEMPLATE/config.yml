@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Zero-Secret OIDC Repo Onboarding
+    url: https://github-atlas.com/contribute.html?utm_source=github
+    about: Generate a workflow YAML with id-token:write to index your public repo via GitHub Actions.
+  - name: Agent Coding Q&A Gap Radar
+    url: https://github-atlas.com/qa.html?utm_source=github
+    about: Browse hard unaccepted Stack Overflow questions & code-first answers for AI agents.
+  - name: Connect over MCP (2026-07-28)
+    url: https://github-atlas.com/agents.html?utm_source=github
+    about: One-click Cursor, VS Code, Claude Code, Codex & Gemini CLI setup.

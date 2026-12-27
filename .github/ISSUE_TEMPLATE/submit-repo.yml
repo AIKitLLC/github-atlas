@@ -1,0 +1,45 @@
+name: Submit a public repository to Change Atlas
+description: Propose a public GitHub repository for indexing, ecosystem comparison, or badge showcase.
+title: "[repo] owner/repo"
+labels: ["repo-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Want instant self-serve indexing instead of waiting? Fork or own the repo and run our zero-secret OIDC GitHub Action at **[github-atlas.com/contribute.html](https://github-atlas.com/contribute.html?utm_source=github)** (`id-token: write`, no API keys required).
+  - type: input
+    id: repo
+    attributes:
+      label: Public repository (`owner/repo`)
+      description: Must be a publicly accessible GitHub repository.
+      placeholder: e.g. apache/maven or astral-sh/uv
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary ecosystem category
+      options:
+        - frontend
+        - backend
+        - ai_agents
+        - llm_inference
+        - databases
+        - build_toolchains
+        - cloud_wasm
+        - code_intel
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why should developers or coding agents inspect this repo?
+      description: Optional context (active PRs, architecture questions, or performance benchmarks). Never paste secrets or private URLs.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Public-only confirmation
+      options:
+        - label: This repository is public and contains no credentials, tokens, or private data in this issue.
+          required: true
