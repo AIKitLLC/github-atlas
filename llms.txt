@@ -2,6 +2,10 @@
 
 > Public client configs, Official MCP Registry manifest, zero-secret composite GitHub Action (`AIKitLLC/github-atlas@v1`), OIDC workflow template, and corpus SHA-256 verifier for Change Atlas (https://github-atlas.com). Stateless Streamable HTTP MCP 2026-07-28 with dual-era fallback (2025-11-25, 2025-06-18, 2025-03-26). No auth token required for public reads. Never send private data.
 
+## Start Here (Agent Onboarding Router)
+
+- Agent Onboarding Router (compact ~400-token sheet — ask dev goal, then return ONE best link/command/MCP call): https://github-atlas.com/onboard.md
+
 ## Endpoints
 
 - Live MCP Server: https://github-atlas.com/mcp
@@ -25,7 +29,7 @@
 - Packs Catalog JSON: https://github-atlas.com/corpus/packs-catalog.json
 - Marketing / UX / AX Scorecard JSON: https://github-atlas.com/corpus/marketing-ux-ax-scorecard-v1.json
 - Agent Q&A Gaps JSON: https://github-atlas.com/corpus/agent-qa-gaps-v1.json
-- Composite GitHub Action: `uses: AIKitLLC/github-atlas@v1` (release `v1.1.0`)
+- Composite GitHub Action: `uses: AIKitLLC/github-atlas@v1` (release `v1.3.0`)
 - Verifier Script: `node bin/verify-atlas.mjs` (optional `--sbom`)
 
 ## Config Files in This Repo

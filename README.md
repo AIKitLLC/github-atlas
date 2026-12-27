@@ -1,8 +1,10 @@
 # Change Atlas (`github-atlas.com`)
 
+> **Onboard via your AI agent:** Feed [`https://github-atlas.com/onboard.md`](https://github-atlas.com/onboard.md) (or [`/llms.txt`](https://github-atlas.com/llms.txt)) into Claude Code, Codex, Cursor, or ChatGPT — your agent asks what repo, language, or task you work on and routes you straight to the single best graph, review, benchmark pack, or Action.
+
 [![openai/codex on Change Atlas](https://github-atlas.com/badge/openai/codex.svg)](https://github-atlas.com/openai/codex?utm_source=github)
 [![AIKitLLC/rul-sqlite freshness](https://github-atlas.com/badge/AIKitLLC/rul-sqlite.svg?style=freshness)](https://github-atlas.com/AIKitLLC/rul-sqlite?utm_source=github)
-[![Release v1.2.0](https://img.shields.io/badge/release-v1.2.0-1f6feb)](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.2.0)
+[![Release v1.3.0](https://img.shields.io/badge/release-v1.3.0-1f6feb)](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0)
 [![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28%20stateless-1f6feb)](https://github-atlas.com/agents.html?utm_source=github)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
@@ -22,7 +24,7 @@ Add zero-secret Change Atlas verification to any workflow — no API keys, no `c
     repo: ${{ github.repository }}
 ```
 
-Latest release: **[`v1.2.0` — Community Repo Intake, Security & Contributor Docs](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.2.0)** (floating major tag `@v1` tracks the latest `v1.x.y` release).
+Latest release: **[`v1.3.0` — Agent-First Onboarding Router (`onboard.md`) & Prompt](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0)** (floating major tag `@v1` tracks the latest `v1.x.y` release).
 
 | Input | Default | Purpose |
 |---|---|---|
@@ -159,4 +161,4 @@ node bin/verify-atlas.mjs --sbom
   - [`AIKitLLC/oss-maintainer-agent`](https://github.com/AIKitLLC/oss-maintainer-agent) — automated OSS maintenance workflows
   - [`AIKitLLC/github-assets-indexer`](https://github.com/AIKitLLC/github-assets-indexer) — GitHub asset indexing companion
 
-Releases: [`v1.2.0`](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.2.0) · Portal: [GitHub Pages Mirror](https://aikitllc.github.io/github-atlas/) · Canonical site: [github-atlas.com](https://github-atlas.com/?utm_source=github)
+Releases: [`v1.3.0`](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0) · Portal: [GitHub Pages Mirror](https://aikitllc.github.io/github-atlas/) · Canonical site: [github-atlas.com](https://github-atlas.com/?utm_source=github)
