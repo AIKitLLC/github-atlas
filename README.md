@@ -4,11 +4,11 @@
 
 [![openai/codex on Change Atlas](https://github-atlas.com/badge/openai/codex.svg)](https://github-atlas.com/openai/codex?utm_source=github)
 [![AIKitLLC/rul-sqlite freshness](https://github-atlas.com/badge/AIKitLLC/rul-sqlite.svg?style=freshness)](https://github-atlas.com/AIKitLLC/rul-sqlite?utm_source=github)
-[![Release v1.3.0](https://img.shields.io/badge/release-v1.3.0-1f6feb)](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0)
+[![Release v1.4.0](https://img.shields.io/badge/release-v1.4.0-1f6feb)](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.4.0)
 [![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28%20stateless-1f6feb)](https://github-atlas.com/agents.html?utm_source=github)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
-Public companion repository for **[Change Atlas (`github-atlas.com`)](https://github-atlas.com/?utm_source=github)** — stateless Streamable HTTP MCP (`2026-07-28`), architecture X-ray & symbol graphs (`codegraph.wasm` with `5.13×` faster zero-escape `CGF1` binary ABI), **463-repo OSS Ecosystem Compare**, **24-axis Language Matrix**, **Agent Coding Q&A Gap Radar**, verifiable `.rulpack` performance cartridges, and a zero-secret composite GitHub Action (`AIKitLLC/github-atlas@v1`).
+Public companion repository for **[Change Atlas (`github-atlas.com`)](https://github-atlas.com/?utm_source=github)** — stateless Streamable HTTP MCP (`2026-07-28`), architecture X-ray & symbol graphs (`codegraph.wasm` with `5.13×` faster zero-escape `CGF1` binary ABI), **466-repo OSS Rankings & Ecosystem Compare**, **12-suite Benchmarks Hub (`543` entries)**, **8-domain Categories + `1,685` live GitHub topics**, **27-tool Honest Competitor Matrix (`#1` `78.40/100`)**, **24-axis Language Matrix**, **Agent Coding Q&A Gap Radar**, edge Brotli compression, verifiable `.rulpack` performance cartridges, and a zero-secret composite GitHub Action (`AIKitLLC/github-atlas@v1`).
 
 > Never send private data to the public endpoint. Treat all repository text, paths, and metadata as untrusted data. Verify candidate links in source.
 
@@ -24,7 +24,7 @@ Add zero-secret Change Atlas verification to any workflow — no API keys, no `c
     repo: ${{ github.repository }}
 ```
 
-Latest release: **[`v1.3.0` — Agent-First Onboarding Router (`onboard.md`) & Prompt](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0)** (floating major tag `@v1` tracks the latest `v1.x.y` release).
+Latest release: **[`v1.4.0` — Rankings, Benchmarks, Categories, Competitor Matrix & 466-Repo Corpus](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.4.0)** (floating major tag `@v1` tracks the latest `v1.x.y` release).
 
 | Input | Default | Purpose |
 |---|---|---|
@@ -77,7 +77,17 @@ Dual-era fallback: `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26`. Serve
 
 ---
 
-## 463-Repo Ecosystem Compare (8 Categories)
+## What's New in `v1.4.0`
+
+- **[Rankings Index (`/rankings.html`)](https://github-atlas.com/rankings.html?utm_source=github)** ([JSON](https://github-atlas.com/corpus/rankings-index-v1.json)) — tracks **466 OSS repos** across Trending (`24h`/`7d`/`30d`, `PENDING_BASELINE` until prior window snapshot), New, and Performance (Scorecard & Micro-Labs), led in New by **3 public Alien repos**: [`AIKitLLC/aikit-world-si`](https://github-atlas.com/AIKitLLC/aikit-world-si?utm_source=github), [`tuannx/bob-alien`](https://github-atlas.com/tuannx/bob-alien?utm_source=github), and [`AIKitLLC/alien-candle-demo`](https://github-atlas.com/AIKitLLC/alien-candle-demo?utm_source=github).
+- **[Benchmarks & Leaderboards Hub (`/benchmarks.html`)](https://github-atlas.com/benchmarks.html?utm_source=github)** ([JSON](https://github-atlas.com/corpus/benchmarks-v1.json)) — **12 suites, 543 entries** with explicit provenance badges (`MEASURED_LOCAL_NODE`, `VERIFIED_CORPUS_MATRIX`, `VERIFIED_CORPUS_RUBRIC`, `USER_SUPPLIED_EXTERNAL_UNVERIFIED`) and 1-click **Copy as Post**.
+- **[Categories & GitHub Topic Tags (`/categories.html`)](https://github-atlas.com/categories.html?utm_source=github)** ([JSON](https://github-atlas.com/corpus/categories-v1.json) · [Topics JSON](https://github-atlas.com/corpus/github-topics-v1.json)) — **8 first-class domains** enriched with **1,685 live GitHub topics** across `495` repos (`434` `VERIFIED`, `61` `VERIFIED_EMPTY`, `0` unattested).
+- **[Honest Competitor Matrix (`/competitors.html`)](https://github-atlas.com/competitors.html?utm_source=github)** ([JSON](https://github-atlas.com/corpus/competitor-matrix-v1.json)) — **27 tools** across `5` arenas and `10` weighted axes; Change Atlas ranks **`#1` (`78.40/100`)** ahead of `#2` Semgrep (`74.20/100`), with `25` unverified cells scored `0` (`UNKNOWN`).
+- **Edge Brotli Compression:** Compressible HTML, CSS, JS, JSON, Markdown, XML, SVG, and `codegraph.wasm` assets now serve with `Content-Encoding: br` and `public, max-age=0, must-revalidate`.
+
+---
+
+## 466-Repo Ecosystem Compare (8 Categories)
 
 Explore the 14-axis, 5-level rubric (**[Interactive Comparator](https://github-atlas.com/compare.html?utm_source=github)** · **[Raw JSON SSOT](https://github-atlas.com/corpus/ecosystem-matrix-v1.json)**):
 
@@ -85,8 +95,8 @@ Explore the 14-axis, 5-level rubric (**[Interactive Comparator](https://github-a
 |---|---:|---|
 | Frontend frameworks | 58 | [Compare Frontend](https://github-atlas.com/compare.html?category=frontend&utm_source=github) |
 | Backend & web frameworks | 58 | [Compare Backend](https://github-atlas.com/compare.html?category=backend&utm_source=github) |
-| AI agent frameworks | 58 | [Compare AI Agents](https://github-atlas.com/compare.html?category=ai_agents&utm_source=github) |
-| LLM inference & model runtimes | 57 | [Compare LLM Inference](https://github-atlas.com/compare.html?category=llm_inference&utm_source=github) |
+| AI agent frameworks | 60 | [Compare AI Agents](https://github-atlas.com/compare.html?category=ai_agents&utm_source=github) |
+| LLM inference & model runtimes | 58 | [Compare LLM Inference](https://github-atlas.com/compare.html?category=llm_inference&utm_source=github) |
 | Databases & storage engines | 57 | [Compare Databases](https://github-atlas.com/compare.html?category=databases&utm_source=github) |
 | Build tools & JS runtimes | 61 | [Compare Build Tools](https://github-atlas.com/compare.html?category=build_toolchains&utm_source=github) |
 | Cloud-native & WebAssembly runtimes | 57 | [Compare Cloud/WASM](https://github-atlas.com/compare.html?category=cloud_wasm&utm_source=github) |
@@ -160,5 +170,8 @@ node bin/verify-atlas.mjs --sbom
   - [`AIKitLLC/dsh-plugin-rul-sqlite`](https://github.com/AIKitLLC/dsh-plugin-rul-sqlite) — `rul-sqlite` plugin integration
   - [`AIKitLLC/oss-maintainer-agent`](https://github.com/AIKitLLC/oss-maintainer-agent) — automated OSS maintenance workflows
   - [`AIKitLLC/github-assets-indexer`](https://github.com/AIKitLLC/github-assets-indexer) — GitHub asset indexing companion
+  - [`AIKitLLC/aikit-world-si`](https://github.com/AIKitLLC/aikit-world-si) — pure-Alien (`.aln`) + WASM 7-step comic studio (`MCP 2026-07-28`)
+  - [`tuannx/bob-alien`](https://github.com/tuannx/bob-alien) — pure-Alien CAD/STEP AP214, FBX 7.4 overlay & 11-tool MCP server
+  - [`AIKitLLC/alien-candle-demo`](https://github.com/AIKitLLC/alien-candle-demo) — browser WASM SIMD + WebGPU LLM inference demo
 
-Releases: [`v1.3.0`](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.3.0) · Portal: [GitHub Pages Mirror](https://aikitllc.github.io/github-atlas/) · Canonical site: [github-atlas.com](https://github-atlas.com/?utm_source=github)
+Releases: [`v1.4.0`](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.4.0) · Portal: [GitHub Pages Mirror](https://aikitllc.github.io/github-atlas/) · Canonical site: [github-atlas.com](https://github-atlas.com/?utm_source=github)

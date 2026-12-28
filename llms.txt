@@ -16,7 +16,11 @@
 - Canonical Site: https://github-atlas.com/
 - Full Manual: https://github-atlas.com/llms-full.txt
 - Client Setup Guide: https://github-atlas.com/agents.html
-- 463-Repo Ecosystem Compare: https://github-atlas.com/compare.html
+- Rankings Index (466 OSS repos, 3 public Alien repos leading New): https://github-atlas.com/rankings.html
+- Benchmarks Hub (12 suites, 543 entries, Copy as Post): https://github-atlas.com/benchmarks.html
+- Categories & Live GitHub Topics (8 domains, 1,685 topics): https://github-atlas.com/categories.html
+- Honest Competitor Matrix (27 tools, #1 78.40/100): https://github-atlas.com/competitors.html
+- 466-Repo Ecosystem Compare: https://github-atlas.com/compare.html
 - 24-Axis Language Matrix: https://github-atlas.com/insights.html?view=languages
 - Agent Coding Q&A Hub: https://github-atlas.com/qa.html
 - BYO-Compute OIDC Onboarding: https://github-atlas.com/contribute.html
@@ -29,7 +33,12 @@
 - Packs Catalog JSON: https://github-atlas.com/corpus/packs-catalog.json
 - Marketing / UX / AX Scorecard JSON: https://github-atlas.com/corpus/marketing-ux-ax-scorecard-v1.json
 - Agent Q&A Gaps JSON: https://github-atlas.com/corpus/agent-qa-gaps-v1.json
-- Composite GitHub Action: `uses: AIKitLLC/github-atlas@v1` (release `v1.3.0`)
+- Rankings Index JSON: https://github-atlas.com/corpus/rankings-index-v1.json
+- Benchmarks Hub JSON: https://github-atlas.com/corpus/benchmarks-v1.json
+- Categories JSON: https://github-atlas.com/corpus/categories-v1.json
+- GitHub Topics JSON: https://github-atlas.com/corpus/github-topics-v1.json
+- Competitor Matrix JSON: https://github-atlas.com/corpus/competitor-matrix-v1.json
+- Composite GitHub Action: `uses: AIKitLLC/github-atlas@v1` (release `v1.4.0`)
 - Verifier Script: `node bin/verify-atlas.mjs` (optional `--sbom`)
 
 ## Config Files in This Repo
