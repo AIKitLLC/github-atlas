@@ -173,5 +173,6 @@ node bin/verify-atlas.mjs --sbom
   - [`AIKitLLC/aikit-world-si`](https://github.com/AIKitLLC/aikit-world-si) — pure-Alien (`.aln`) + WASM 7-step comic studio (`MCP 2026-07-28`)
   - [`tuannx/bob-alien`](https://github.com/tuannx/bob-alien) — pure-Alien CAD/STEP AP214, FBX 7.4 overlay & 11-tool MCP server
   - [`AIKitLLC/alien-candle-demo`](https://github.com/AIKitLLC/alien-candle-demo) — browser WASM SIMD + WebGPU LLM inference demo
+  - [`AIKitLLC/game-product-design-skills`](https://github.com/AIKitLLC/game-product-design-skills) — agent skill for game and product design
 
 Releases: [`v1.4.0`](https://github.com/AIKitLLC/github-atlas/releases/tag/v1.4.0) · Portal: [GitHub Pages Mirror](https://aikitllc.github.io/github-atlas/) · Canonical site: [github-atlas.com](https://github-atlas.com/?utm_source=github)
